@@ -1,0 +1,63 @@
+services:
+
+  # ---------- Database ----------
+  postgres:
+    image: postgres:17                      # official image, no build needed
+    env_file: .env                          # POSTGRES_USER / PASSWORD / DB create the database
+    ports:
+      - "127.0.0.1:5432:5432"               # reachable from this PC only (Power BI, DBeaver)
+    volumes:
+      - pgdata:/var/lib/postgresql/data     # database files survive container restarts
+      - ./sql/init:/docker-entrypoint-initdb.d:ro   # scripts run on first start (step 9)
+    shm_size: 1gb                           # shared memory for parallel queries
+    command: >
+      postgres
+      -c shared_buffers=2GB
+      -c effective_cache_size=6GB
+      -c work_mem=64MB
+      -c maintenance_work_mem=1GB
+      -c max_wal_size=8GB
+      -c checkpoint_timeout=30min
+      -c max_parallel_workers_per_gather=2
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+
+  # ---------- One-off Python jobs ----------
+  pipeline:
+    build: .                                # built from your Dockerfile
+    image: homecredit-py
+    profiles: ["tools"]                     # not started by "docker compose up"
+    env_file: .env
+    environment:
+      PYTHONPATH: /app                      # lets any script or notebook "import src..."
+    volumes:
+      - .:/app                              # project folder appears inside at /app
+    working_dir: /app
+    depends_on:
+      postgres:
+        condition: service_healthy          # wait until the database is ready
+
+  # ---------- Notebooks ----------
+  jupyter:
+    build: .
+    image: homecredit-py
+    profiles: ["dev"]
+    env_file: .env
+    environment:
+      PYTHONPATH: /app
+    volumes:
+      - .:/app
+    working_dir: /app
+    ports:
+      - "127.0.0.1:8888:8888"
+    command: jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root --ServerApp.root_dir=/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata:                                   # named volume managed by Docker

@@ -1,0 +1,10 @@
+data/
+models/
+.git/
+.env
+notebooks/
+powerbi/
+*.docx
+**/__pycache__/
+**/.ipynb_checkpoints/
+.pytest_cache/

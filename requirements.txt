@@ -1,0 +1,23 @@
+# --- Data handling ---
+pandas==3.1.2         # main dataframe library (plan: pandas 3.x with Arrow-backed dtypes)
+numpy==2.5.5                 # numerical arrays, used by pandas and all ML libraries
+pyarrow==26.0.1               # reads Parquet files and powers dtype_backend="pyarrow"
+
+# --- Database ---
+SQLAlchemy==2.1.10         # connects pandas to PostgreSQL (pd.read_sql, to_sql)
+psycopg[binary]==3.3.10    # the PostgreSQL driver; [binary] includes the C library, so nothing to compile
+
+# --- Modelling ---
+scikit-learn==1.10.0         # logistic regression, StratifiedGroupKFold, ROC-AUC, calibration
+lightgbm==4.7.0              # main gradient-boosting candidate
+xgboost==3.4.1               # second boosting candidate
+optuna==5.1.0                # hyperparameter tuning with a capped budget
+shap==0.54.1                  # explanations and reason codes
+
+# --- Plotting and notebooks ---
+matplotlib==3.11.2            # charts (weekly Gini, calibration curves)
+jupyterlab==4.7.0            # the notebook interface for the jupyter service
+
+# --- Testing ---
+pytest==9.2.0                # runs the tests in tests/
+httpx==0.29.0                 # needed by FastAPI's test client (API tests in Phase 7)
