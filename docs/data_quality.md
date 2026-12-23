@@ -127,9 +127,9 @@ So every event in the ~14 days after a decision is information the lender did no
 | Kind | Columns | Evidence | Decision |
 |---|---|---|---|
 | Retrieval dates (when data was obtained) | `responsedate_*`, `assignmentdate_*`, `recorddate_4527225d`, `refreshdate_3813885d`, `lastupdate_*` | ~100% after (tax), 51–89% after (bureau updates) | Never used as features; records kept |
-| Planned dates (future by design) | `dateofcredend_289d`, `contractmaturitydate_151d`, `dateofcredend_353d` (planned end of closed contracts; actual closure is `dateofrealrepmt_138d`), `firstdatedue_489d`, `firstnonzeroinstldate_307d`, `contractenddate_991d` | 97–99% after for active contracts | Keep, as "days until" |
+| Planned dates (future by design) | `dateofcredend_289d`, `contractmaturitydate_151d`, `dateofcredend_353d` (planned end of closed contracts; actual closure is `dateofrealrepmt_138d`), `firstnonzeroinstldate_307d`, `contractenddate_991d` | 97–99% after for active contracts | Keep, as "days until" |
 | Event dates in depth-1/2 tables | e.g. `creationdate_885d`, `approvaldate_319d`, `dateofcredstart_739d`, `dateofrealrepmt_138d`, `numberofoverdueinstlmaxdat_641d`, `overdueamountmax2date_1142d`, `contractdate_551d`, `pmts_date_1107d`, tax deduction/processing dates | 0.5–22% after | Records dated after the decision dropped before aggregating ("on or before" kept) |
-| Event dates in `static_0` | e.g. `lastdelinqdate_224d`, `datelastunpaid_3546854d`, `lastrejectdate_50d`, `lastapplicationdate_877d`, `dtlastpmtallstes_4499206d`, `firstclxcampaign_1125d` | 1–23% after | After the decision → NULL |
+| Event dates in `static_0` | e.g. `lastdelinqdate_224d`, `datelastunpaid_3546854d`, `firstdatedue_489d`, `lastrejectdate_50d`, `lastapplicationdate_877d`, `dtlastpmtallstes_4499206d`, `firstclxcampaign_1125d` | 1–23% after | After the decision → NULL |
 | Mostly post-decision | `lastrepayingdate_696d`, `validfrom_1069d` | (83% after, 2,377 values), (36% after; no values in the holdout) | Drop the column |
 
 ### Evidence that post-decision events carry the outcome
