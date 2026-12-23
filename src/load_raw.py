@@ -8,6 +8,7 @@ Usage (from the project folder):
     docker compose run --rm pipeline python -m src.load_raw --list
     docker compose run --rm pipeline python -m src.load_raw --tables base
     docker compose run --rm pipeline python -m src.load_raw            # all tables
+    docker compose run --rm pipeline python -m src.load_raw --definitions
 """
 import argparse
 import io
@@ -24,6 +25,7 @@ from sqlalchemy import text
 from src.db import get_engine
 
 DATA_DIR = Path("data/raw/parquet_files/train")
+DEFINITIONS_FILE = Path("data/raw/feature_definitions.csv")
 
 # Integer columns whose values fit in SMALLINT (checked on the data: max 528).
 SMALLINT_COLUMNS = {"week_num", "target", "num_group1", "num_group2"}
@@ -115,6 +117,21 @@ def load_table(table: str, files: list[Path], batch_size: int) -> None:
     print(f"  done: {count:,} rows, matches Parquet ({time.time() - started:,.0f}s)")
 
 
+def load_feature_definitions(path: Path = DEFINITIONS_FILE) -> None:
+    df = pacsv.read_csv(path).to_pandas()
+    df.rename(columns={"Variable": "variable_original", "Description": "description"}, inplace=True)
+    df["variable"] = df["variable_original"].str.lower()
+    duplicates = df.loc[df["variable"].duplicated(), "variable"].tolist()
+    if duplicates:
+        raise ValueError(f"Duplicate variable names after lower-casing: {duplicates}")
+
+    with get_engine().begin() as conn:  # one transaction: replace + key, or nothing
+        df.to_sql("feature_definitions", conn, schema="raw",
+                           if_exists="replace", index=False)
+        conn.execute(text("ALTER TABLE raw.feature_definitions ADD PRIMARY KEY (variable)"))
+    print(f"raw.feature_definitions: {len(df)} rows loaded from {path}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Load training Parquet files into PostgreSQL.")
     parser.add_argument("--tables", nargs="+", help="tables to load (default: all)")
@@ -122,8 +139,15 @@ def main() -> None:
     parser.add_argument("--batch-size", type=int, default=200_000,
                         help="rows per batch read from Parquet (lower it if memory runs short)")
     parser.add_argument("--list", action="store_true", help="list the tables found and exit")
+    parser.add_argument("--definitions", action="store_true",
+                        help="load feature_definitions.csv into raw.feature_definitions and exit")
+    parser.add_argument("--definitions-file", type=Path, default=DEFINITIONS_FILE)
     args = parser.parse_args()
 
+    if args.definitions:
+            load_feature_definitions(args.definitions_file)
+            return
+    
     tables = find_tables(args.data_dir)
     if not tables:
         raise SystemExit(f"No train_*.parquet files found in {args.data_dir}")
