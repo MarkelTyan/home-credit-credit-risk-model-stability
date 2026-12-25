@@ -45,12 +45,28 @@ def lgbm(params: dict | None = None, num_boost_round: int = 5000, early_stopping
             p, train, num_boost_round=num_boost_round, valid_sets=[early],
             callbacks=[lgb.early_stopping(early_stopping_rounds, verbose=False)],
         )
+        booster.free_dataset()          # drop the binned training data: predicting needs only the trees
         best = booster.best_iteration
         return FittedModel(predict=lambda X: booster.predict(X, num_iteration=best),
                            best_iteration=best)
 
     return fit
 
+def seed_average(make_fit, seeds=(SEED, 1, 2)):
+    """Train one model per seed and average their predicted probabilities.
+
+    make_fit(seed) returns a fit function, e.g. lambda s: lgbm({"seed": s}).
+    Averaging cancels part of each model's random noise (row and column sampling),
+    so comparisons between feature sets are less driven by luck.
+    """
+    def fit(X_fit, y_fit, X_early, y_early):
+        models = [make_fit(s)(X_fit, y_fit, X_early, y_early) for s in seeds]
+        iterations = [m.best_iteration for m in models if m.best_iteration is not None]
+        return FittedModel(
+            predict=lambda X: np.mean([m.predict(X) for m in models], axis=0),
+            best_iteration=int(round(np.mean(iterations))) if iterations else None,
+        )
+    return fit
 
 def _logreg_preprocessor(X: pd.DataFrame, n_bins: int) -> ColumnTransformer:
     categorical = X.select_dtypes("category").columns.tolist()

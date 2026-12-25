@@ -20,9 +20,12 @@ import numpy as np
 import pandas as pd
 from sqlalchemy import text
 
-from src.db import get_engine
+import re
+import pyarrow as pa
+
+from src.db import get_engine, read_sql
 from src.metrics import gini, gini_trend, ks, pr_auc, weekly_gini
-from src.validation import forward_folds
+from src.validation import forward_folds, HOLDOUT_FIRST_WEEK
 
 
 @dataclass
@@ -45,6 +48,60 @@ def _release_memory() -> None:
         ctypes.CDLL("libc.so.6").malloc_trim(0)
     except OSError:                    # not Linux: nothing to trim
         pass
+
+
+GROUP_NAME = re.compile(r"^[a-z][a-z0-9_]*$")
+
+
+def load_features(groups: list[str], first_holdout_week: int = HOLDOUT_FIRST_WEEK) -> pd.DataFrame:
+    """Development cases with case_id, week_num, target and the columns of features.agg_<group>.
+    Rows are ordered by case_id, so the same data always gives the same model.
+    """
+    bad = [g for g in groups if not GROUP_NAME.match(g)]
+    if bad:
+        raise ValueError(f"Unexpected group names: {bad}")
+    joins = "\n".join(f"LEFT JOIN features.agg_{g} USING (case_id)" for g in groups)
+    query = (
+        "SELECT *\n"
+        "FROM (SELECT case_id, week_num, target FROM raw.base WHERE week_num < :first_holdout_week) AS b\n"
+        f"{joins}\n"
+        "ORDER BY case_id"
+    )
+    return read_sql(query, {"first_holdout_week": first_holdout_week})
+
+
+def load_case_features(first_holdout_week: int = HOLDOUT_FIRST_WEEK) -> pd.DataFrame:
+    """Development cases with case_id, week_num, target and every column of features.case_features.
+    Rows are ordered by case_id, so the same data always gives the same model.
+    """
+    return read_sql(
+        "SELECT *\n"
+        "FROM (SELECT case_id, week_num, target FROM raw.base WHERE week_num < :first_holdout_week) AS b\n"
+        "JOIN features.case_features USING (case_id)\n"
+        "ORDER BY case_id",
+        {"first_holdout_week": first_holdout_week})
+
+
+def model_frame(df: pd.DataFrame, id_columns=("case_id", "week_num", "target")):
+    """Split into (X, ids): numbers and flags -> float32, text -> category.
+
+    Feature tables hold no dates (the cleaning views turn them into days), so a date
+    column here means a cleaning view missed it: fail rather than guess.
+    """
+    ids = df[list(id_columns)].reset_index(drop=True)
+    columns = {}
+    for c in df.columns:
+        if c in id_columns:
+            continue
+        kind = df[c].dtype.pyarrow_dtype
+        if pa.types.is_date(kind) or pa.types.is_timestamp(kind):
+            raise TypeError(f"{c} is still a date: it should be days before the decision")
+        if pa.types.is_string(kind) or pa.types.is_large_string(kind):
+            columns[c] = pd.Categorical(df[c].to_numpy(dtype=object, na_value=None))
+        else:
+            columns[c] = df[c].to_numpy(dtype=np.float32, na_value=np.nan)
+    return pd.DataFrame(columns), ids
+
 
 def run_forward_cv(fit, X: pd.DataFrame, ids: pd.DataFrame, verbose: bool = True) -> CVResult:
     """Train `fit` on each forward fold and score the following block."""
