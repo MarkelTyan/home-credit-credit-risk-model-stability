@@ -1,0 +1,1431 @@
+{
+  "source": "features.case_features",
+  "created": "2026-12-25",
+  "n_features": 356,
+  "features": [
+    {
+      "name": "actualdpdtolerance_344p",
+      "dtype": "float32"
+    },
+    {
+      "name": "amtinstpaidbefduel24m_4187115a",
+      "dtype": "float32"
+    },
+    {
+      "name": "annuity_780a",
+      "dtype": "float32"
+    },
+    {
+      "name": "annuitynextmonth_57a",
+      "dtype": "float32"
+    },
+    {
+      "name": "applications30d_658l",
+      "dtype": "float32"
+    },
+    {
+      "name": "applicationscnt_1086l",
+      "dtype": "float32"
+    },
+    {
+      "name": "applicationscnt_464l",
+      "dtype": "float32"
+    },
+    {
+      "name": "applicationscnt_629l",
+      "dtype": "float32"
+    },
+    {
+      "name": "applicationscnt_867l",
+      "dtype": "float32"
+    },
+    {
+      "name": "avgdbddpdlast24m_3658932p",
+      "dtype": "float32"
+    },
+    {
+      "name": "avgdbddpdlast3m_4187120p",
+      "dtype": "float32"
+    },
+    {
+      "name": "avgdbdtollast24m_4525197p",
+      "dtype": "float32"
+    },
+    {
+      "name": "avgdpdtolclosure24_3658938p",
+      "dtype": "float32"
+    },
+    {
+      "name": "avginstallast24m_3658937a",
+      "dtype": "float32"
+    },
+    {
+      "name": "avglnamtstart24m_4525187a",
+      "dtype": "float32"
+    },
+    {
+      "name": "avgmaxdpdlast9m_3716943p",
+      "dtype": "float32"
+    },
+    {
+      "name": "avgoutstandbalancel6m_4187114a",
+      "dtype": "float32"
+    },
+    {
+      "name": "avgpmtlast12m_4525200a",
+      "dtype": "float32"
+    },
+    {
+      "name": "bankacctype_710l",
+      "dtype": "category"
+    },
+    {
+      "name": "cardtype_51l",
+      "dtype": "category"
+    },
+    {
+      "name": "clientscnt12m_3712952l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt3m_3712950l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt6m_3712949l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_100l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_1022l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_1071l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_1130l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_157l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_304l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_493l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_533l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_887l",
+      "dtype": "float32"
+    },
+    {
+      "name": "clientscnt_946l",
+      "dtype": "float32"
+    },
+    {
+      "name": "cntincpaycont9m_3716944l",
+      "dtype": "float32"
+    },
+    {
+      "name": "cntpmts24_3658933l",
+      "dtype": "float32"
+    },
+    {
+      "name": "commnoinclast6m_3546845l",
+      "dtype": "float32"
+    },
+    {
+      "name": "credamount_770a",
+      "dtype": "float32"
+    },
+    {
+      "name": "credtype_322l",
+      "dtype": "category"
+    },
+    {
+      "name": "currdebt_22a",
+      "dtype": "float32"
+    },
+    {
+      "name": "currdebtcredtyperange_828a",
+      "dtype": "float32"
+    },
+    {
+      "name": "datefirstoffer_1144d",
+      "dtype": "float32"
+    },
+    {
+      "name": "datefirstoffer_1144d_legacy",
+      "dtype": "float32"
+    },
+    {
+      "name": "datelastinstal40dpd_247d",
+      "dtype": "float32"
+    },
+    {
+      "name": "datelastunpaid_3546854d",
+      "dtype": "float32"
+    },
+    {
+      "name": "daysoverduetolerancedd_3976961l",
+      "dtype": "float32"
+    },
+    {
+      "name": "disbursedcredamount_1113a",
+      "dtype": "float32"
+    },
+    {
+      "name": "disbursementtype_67l",
+      "dtype": "category"
+    },
+    {
+      "name": "downpmt_116a",
+      "dtype": "float32"
+    },
+    {
+      "name": "dtlastpmtallstes_4499206d",
+      "dtype": "float32"
+    },
+    {
+      "name": "eir_270l",
+      "dtype": "float32"
+    },
+    {
+      "name": "equalityempfrom_62l",
+      "dtype": "float32"
+    },
+    {
+      "name": "firstclxcampaign_1125d",
+      "dtype": "float32"
+    },
+    {
+      "name": "firstclxcampaign_1125d_censored",
+      "dtype": "float32"
+    },
+    {
+      "name": "firstdatedue_489d",
+      "dtype": "float32"
+    },
+    {
+      "name": "homephncnt_628l",
+      "dtype": "float32"
+    },
+    {
+      "name": "inittransactioncode_186l",
+      "dtype": "category"
+    },
+    {
+      "name": "interestrategrace_34l",
+      "dtype": "float32"
+    },
+    {
+      "name": "isbidproduct_1095l",
+      "dtype": "float32"
+    },
+    {
+      "name": "isdebitcard_729l",
+      "dtype": "float32"
+    },
+    {
+      "name": "lastapprcommoditycat_1041m",
+      "dtype": "category"
+    },
+    {
+      "name": "lastapprcredamount_781a",
+      "dtype": "float32"
+    },
+    {
+      "name": "lastcancelreason_561m",
+      "dtype": "category"
+    },
+    {
+      "name": "lastrejectcommoditycat_161m",
+      "dtype": "category"
+    },
+    {
+      "name": "lastrejectcredamount_222a",
+      "dtype": "float32"
+    },
+    {
+      "name": "lastrejectdate_50d",
+      "dtype": "float32"
+    },
+    {
+      "name": "lastrejectreason_759m",
+      "dtype": "category"
+    },
+    {
+      "name": "lastrejectreasonclient_4145040m",
+      "dtype": "category"
+    },
+    {
+      "name": "lastst_736l",
+      "dtype": "category"
+    },
+    {
+      "name": "maininc_215a",
+      "dtype": "float32"
+    },
+    {
+      "name": "mastercontrelectronic_519l",
+      "dtype": "float32"
+    },
+    {
+      "name": "mastercontrexist_109l",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxannuity_159a",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxannuity_4075009a",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdbddpdlast1m_3658939p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdbddpdtollast12m_3658940p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdbddpdtollast6m_4187119p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdebt4_972a",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdfrom6mto36m_3546853p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdinstldate_3546855d",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdinstlnum_3546846p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdlast12m_727p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdlast24m_143p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdlast3m_392p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdlast6m_474p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdlast9m_1059p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxdpdtolerance_374p",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxinstallast24m_3658928a",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxlnamtstart6m_4525199a",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxoutstandbalancel12m_4187113a",
+      "dtype": "float32"
+    },
+    {
+      "name": "maxpmtlast3m_4525190a",
+      "dtype": "float32"
+    },
+    {
+      "name": "mindbddpdlast24m_3658935p",
+      "dtype": "float32"
+    },
+    {
+      "name": "mobilephncnt_593l",
+      "dtype": "float32"
+    },
+    {
+      "name": "monthsannuity_845l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numactivecredschannel_414l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numactiverelcontr_750l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numcontrs3months_479l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numincomingpmts_3546848l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstlallpaidearly3d_817l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstls_657l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstlsallpaid_934l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstlswithdpd10_728l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstlswithdpd5_4187116l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstpaidearly5d_1087l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstpaidearly_338l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstpaidlastcontr_4325080l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstpaidlate1d_3546852l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinstregularpaid_973l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numinsttopaygr_769l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numnotactivated_1143l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numpmtchanneldd_318l",
+      "dtype": "float32"
+    },
+    {
+      "name": "numrejects9m_859l",
+      "dtype": "float32"
+    },
+    {
+      "name": "opencred_647l",
+      "dtype": "float32"
+    },
+    {
+      "name": "paytype1st_925l",
+      "dtype": "category"
+    },
+    {
+      "name": "paytype_783l",
+      "dtype": "category"
+    },
+    {
+      "name": "pctinstlsallpaidearl3d_427l",
+      "dtype": "float32"
+    },
+    {
+      "name": "pctinstlsallpaidlat10d_839l",
+      "dtype": "float32"
+    },
+    {
+      "name": "pctinstlsallpaidlate1d_3546856l",
+      "dtype": "float32"
+    },
+    {
+      "name": "pctinstlsallpaidlate4d_3546849l",
+      "dtype": "float32"
+    },
+    {
+      "name": "pctinstlsallpaidlate6d_3546844l",
+      "dtype": "float32"
+    },
+    {
+      "name": "pmtnum_254l",
+      "dtype": "float32"
+    },
+    {
+      "name": "posfpd10lastmonth_333p",
+      "dtype": "float32"
+    },
+    {
+      "name": "posfpd30lastmonth_3976960p",
+      "dtype": "float32"
+    },
+    {
+      "name": "posfstqpd30lastmonth_3976962p",
+      "dtype": "float32"
+    },
+    {
+      "name": "price_1097a",
+      "dtype": "float32"
+    },
+    {
+      "name": "sellerplacecnt_915l",
+      "dtype": "float32"
+    },
+    {
+      "name": "sellerplacescnt_216l",
+      "dtype": "float32"
+    },
+    {
+      "name": "sumoutstandtotal_3546847a",
+      "dtype": "float32"
+    },
+    {
+      "name": "totalsettled_863a",
+      "dtype": "float32"
+    },
+    {
+      "name": "totinstallast1m_4525188a",
+      "dtype": "float32"
+    },
+    {
+      "name": "twobodfilling_608l",
+      "dtype": "category"
+    },
+    {
+      "name": "typesuite_864l",
+      "dtype": "category"
+    },
+    {
+      "name": "contractssum_5085716l",
+      "dtype": "float32"
+    },
+    {
+      "name": "days120_123l",
+      "dtype": "float32"
+    },
+    {
+      "name": "days180_256l",
+      "dtype": "float32"
+    },
+    {
+      "name": "days30_165l",
+      "dtype": "float32"
+    },
+    {
+      "name": "days360_512l",
+      "dtype": "float32"
+    },
+    {
+      "name": "days90_310l",
+      "dtype": "float32"
+    },
+    {
+      "name": "education_1103m",
+      "dtype": "category"
+    },
+    {
+      "name": "firstquarter_103l",
+      "dtype": "float32"
+    },
+    {
+      "name": "for3years_128l",
+      "dtype": "float32"
+    },
+    {
+      "name": "for3years_504l",
+      "dtype": "float32"
+    },
+    {
+      "name": "for3years_584l",
+      "dtype": "float32"
+    },
+    {
+      "name": "formonth_118l",
+      "dtype": "float32"
+    },
+    {
+      "name": "formonth_206l",
+      "dtype": "float32"
+    },
+    {
+      "name": "formonth_535l",
+      "dtype": "float32"
+    },
+    {
+      "name": "forquarter_1017l",
+      "dtype": "float32"
+    },
+    {
+      "name": "forquarter_462l",
+      "dtype": "float32"
+    },
+    {
+      "name": "forquarter_634l",
+      "dtype": "float32"
+    },
+    {
+      "name": "fortoday_1092l",
+      "dtype": "float32"
+    },
+    {
+      "name": "forweek_1077l",
+      "dtype": "float32"
+    },
+    {
+      "name": "forweek_528l",
+      "dtype": "float32"
+    },
+    {
+      "name": "forweek_601l",
+      "dtype": "float32"
+    },
+    {
+      "name": "foryear_618l",
+      "dtype": "float32"
+    },
+    {
+      "name": "foryear_818l",
+      "dtype": "float32"
+    },
+    {
+      "name": "foryear_850l",
+      "dtype": "float32"
+    },
+    {
+      "name": "fourthquarter_440l",
+      "dtype": "float32"
+    },
+    {
+      "name": "requesttype_4525192l",
+      "dtype": "category"
+    },
+    {
+      "name": "riskassesment_302t",
+      "dtype": "category"
+    },
+    {
+      "name": "riskassesment_940t",
+      "dtype": "float32"
+    },
+    {
+      "name": "secondquarter_766l",
+      "dtype": "float32"
+    },
+    {
+      "name": "thirdquarter_1082l",
+      "dtype": "float32"
+    },
+    {
+      "name": "has_static_cb_0",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_applications",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_applications_30d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_applications_90d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_applications_365d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_days_since_last_application",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_days_since_first_application",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_days_since_last_approval",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_approvals_365d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_days_since_last_activation",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_days_since_last_payment_581",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_days_since_last_payment_3545839",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_status_d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_status_k",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_status_a",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_status_t",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_account_ac",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_account_cl",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_account_ca",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_credtype_col",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_credtype_cal",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_credtype_rel",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_init_ndf",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cancel_p94_109_143",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cancel_p30_86_84",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cancel_p180_60_137",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cancel_p73_130_169",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cancel_p198_89_166",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cancel_p85_114_140",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_reject_p94_109_143",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_reject_p99_56_166",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_reject_p45_84_106",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_reject_p198_131_9",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_clientreject_p94_109_143",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_clientreject_p30_86_84",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_bid_product",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_debit_card",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_credamount_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_credamount_mean",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_credamount_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_annuity_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_annuity_mean",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_downpmt_mean",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_currdebt_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_credlmt_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_actualbalance_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_maxhisbal_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_minhisbal_min",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_revolvingaccount_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_income_mean",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_byoccupationinc_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_maxdpdtolerance_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_maxdpdtolerance_positive",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_pmtnum_mean",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_transactions_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_last_status",
+      "dtype": "category"
+    },
+    {
+      "name": "ap_last_credtype",
+      "dtype": "category"
+    },
+    {
+      "name": "ap_last_inittransactioncode",
+      "dtype": "category"
+    },
+    {
+      "name": "ap_last_cancelreason",
+      "dtype": "category"
+    },
+    {
+      "name": "ap_last_rejectreason",
+      "dtype": "category"
+    },
+    {
+      "name": "ap_last_education",
+      "dtype": "category"
+    },
+    {
+      "name": "ap_last_credamount",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_last_annuity",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_last_tenor",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_last_income",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_last_actualdpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_last_days_employed",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cards_active",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cards_cancelled",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_cards_inactive",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_contacts_home_phone",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_contacts_employment_phone",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_contacts_phone",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_contacts_primary_email",
+      "dtype": "float32"
+    },
+    {
+      "name": "ap_n_contact_types",
+      "dtype": "float32"
+    },
+    {
+      "name": "has_applprev",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_n_active",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_n_active_started_365d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_days_since_last_start",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_days_since_first_start",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_end_days_min",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_end_days_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_dpd_positive",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_days_since_worst_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_overdue_positive",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_overduemax_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_overduemax2_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_overdue_instls_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_monthly_instl_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_instl_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_outstanding_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_total_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_residual_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_credlmt_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_instls_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_outstanding_instls_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_nominalrate_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_effectiverate_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_prolonged",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_class_ea6782cc",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_class_01f63ac8",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_class_00135d9c",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_status_other",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_purpose_60c73645",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_purpose_96a8fdfe",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_lenders",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_active_n_home_credit",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_n_closed",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_n_closed_365d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_days_since_last_closure",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_days_since_last_start",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_days_since_first_start",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_days_early_mean",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_dpd_positive",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_days_since_worst_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_overduemax2_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_overdue_instls_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_overdue_instls_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_monthly_instl_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_instl_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_outstanding_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_total_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_residual_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_credlmt_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_instls_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_outstanding_instls_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_nominalrate_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_effectiverate_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_prolonged",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_class_ea6782cc",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_class_01f63ac8",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_class_00135d9c",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_class_42a42e75",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_status_other",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_purpose_60c73645",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_purpose_5065c2b8",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_lenders",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_closed_n_home_credit",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_family_a_contracts_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_family_a_n_role_other",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_family_b_contracts_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_family_b_overdue_total_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_family_b_outstanding_total_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_family_b_n_role_other",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_current_debt_outstanding",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_active_n_months",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_active_n_dpd_positive",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_active_n_dpd_over30",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_active_dpd_max_365d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_active_days_since_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_active_collateral_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_closed_dpd_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_closed_n_dpd_positive",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_closed_n_dpd_over30",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_closed_dpd_max_365d",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_closed_days_since_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_closed_overdue_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "ba_pay_closed_collateral_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "has_bureau_a",
+      "dtype": "float32"
+    },
+    {
+      "name": "pe_n_references",
+      "dtype": "float32"
+    },
+    {
+      "name": "pe_education",
+      "dtype": "category"
+    },
+    {
+      "name": "pe_employed_total",
+      "dtype": "category"
+    },
+    {
+      "name": "pe_industry",
+      "dtype": "category"
+    },
+    {
+      "name": "pe_housetype",
+      "dtype": "category"
+    },
+    {
+      "name": "pe_incometype",
+      "dtype": "category"
+    },
+    {
+      "name": "pe_income",
+      "dtype": "float32"
+    },
+    {
+      "name": "pe_contact_role",
+      "dtype": "category"
+    },
+    {
+      "name": "pe_contact_type",
+      "dtype": "category"
+    },
+    {
+      "name": "pe_contaddr_is_employer_addr",
+      "dtype": "float32"
+    },
+    {
+      "name": "pe_registered_eq_contact_zip",
+      "dtype": "float32"
+    },
+    {
+      "name": "pe_registered_eq_contact_district",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_n_deductions",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_amount_mean",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_amount_median",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_amount_min",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_amount_max",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_amount_sum",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_amount_cv",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_n_employers",
+      "dtype": "float32"
+    },
+    {
+      "name": "tx_share_employer_unknown",
+      "dtype": "float32"
+    },
+    {
+      "name": "has_tax",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_annuity_to_income",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_credit_to_income",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_credit_to_annuity",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_credit_to_price",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_total_instalments_to_income",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_bureau_outstanding_to_income",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_share_contracts_ever_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_share_closed_with_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_share_pay_months_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_share_applications_dpd",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_income_to_tax_deduction",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_income_vs_last_application",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_credit_vs_last_application",
+      "dtype": "float32"
+    },
+    {
+      "name": "dm_credit_vs_largest_previous",
+      "dtype": "float32"
+    }
+  ]
+}

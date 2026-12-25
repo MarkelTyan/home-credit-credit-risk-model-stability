@@ -3,7 +3,9 @@ import re
 
 import pyarrow.parquet as pq
 import pytest
+import json
 
+from pathlib import Path
 from src.db import read_sql
 from src.load_raw import DATA_DIR, find_tables
 
@@ -57,3 +59,12 @@ def test_counts_and_flags_never_null(columns):
     nulls = ", ".join(f"COUNT(*) - COUNT({c}) AS {c}" for c in count_cols)
     row = read_sql(f"SELECT {nulls} FROM features.case_features").iloc[0]
     assert (row == 0).all(), row[row != 0].to_dict()
+
+
+def test_case_features_has_every_listed_feature(columns):
+    path = Path(__file__).resolve().parents[1] / "docs/feature_list.json"
+    if not path.exists():
+        pytest.skip("no feature list yet")
+    listed = [f["name"] for f in json.loads(path.read_text(encoding="utf-8"))["features"]]
+    missing = sorted(set(listed) - set(columns["column_name"]))
+    assert not missing, f"features in the contract but not in features.case_features: {missing}"

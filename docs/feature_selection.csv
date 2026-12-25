@@ -1,0 +1,95 @@
+feature,step,reason
+clientscnt_136l,filters,at least 99% missing
+isbidproductrequest_292l,filters,at least 99% missing
+lastapprcommoditytypec_5251766m,filters,at least 99% missing
+lastotherinc_902a,filters,at least 99% missing
+lastotherlnsexpense_631a,filters,at least 99% missing
+lastrejectcommodtypec_5251769m,filters,at least 99% missing
+payvacationpostpone_4187118d,filters,at least 99% missing
+education_88m,filters,at least 99% missing
+pe_housingtype,filters,at least 99% missing
+pe_role,filters,at least 99% missing
+pe_remitter,filters,at least 99% missing
+applicationcnt_361l,filters,most common value (missing included) in at least 99.5% of rows
+clientscnt_257l,filters,most common value (missing included) in at least 99.5% of rows
+clientscnt_360l,filters,most common value (missing included) in at least 99.5% of rows
+deferredmnthsnum_166l,filters,most common value (missing included) in at least 99.5% of rows
+ap_n_actualdpd_positive,filters,most common value (missing included) in at least 99.5% of rows
+pe_persontype_1072,filters,most common value (missing included) in at least 99.5% of rows
+pe_persontype_792,filters,most common value (missing included) in at least 99.5% of rows
+pe_contaddr_in_list,filters,most common value (missing included) in at least 99.5% of rows
+has_person,filters,most common value (missing included) in at least 99.5% of rows
+interestrate_311l,filters,rank correlation at least 0.98 with a kept feature
+ap_tenor_mean,filters,rank correlation at least 0.98 with a kept feature
+numberofqueries_373l,filters,rank correlation at least 0.98 with a kept feature
+ba_closed_overdue_sum,filters,rank correlation at least 0.98 with a kept feature
+numinstpaidearly5dobd_4499205l,filters,rank correlation at least 0.98 with a kept feature
+ba_active_overdue_sum,filters,rank correlation at least 0.98 with a kept feature
+totaldebt_9a,filters,rank correlation at least 0.98 with a kept feature
+lastactivateddate_801d,filters,rank correlation at least 0.98 with a kept feature
+ap_actualdpd_mean,filters,rank correlation at least 0.98 with a kept feature
+numinstpaidearlyest_4493214l,filters,rank correlation at least 0.98 with a kept feature
+ba_active_overdue_max,filters,rank correlation at least 0.98 with a kept feature
+ap_actualdpd_max,filters,rank correlation at least 0.98 with a kept feature
+sumoutstandtotalest_4493215a,filters,rank correlation at least 0.98 with a kept feature
+numinstpaid_4499208l,filters,rank correlation at least 0.98 with a kept feature
+ap_n_init_cash,filters,rank correlation at least 0.98 with a kept feature
+birthdate_574d,filters,rank correlation at least 0.98 with a kept feature
+dm_bureau_overdue_share,filters,rank correlation at least 0.98 with a kept feature
+ba_family_a_outstanding_total_sum,filters,rank correlation at least 0.98 with a kept feature
+dm_downpayment_share,filters,rank correlation at least 0.98 with a kept feature
+ba_family_a_overdue_total_max,filters,rank correlation at least 0.98 with a kept feature
+ba_active_overdue_instls_sum,filters,rank correlation at least 0.98 with a kept feature
+numinstpaidearly3dest_4493216l,filters,rank correlation at least 0.98 with a kept feature
+numinstpaidearly5dest_4493211l,filters,rank correlation at least 0.98 with a kept feature
+ap_outstandingdebt_sum,filters,rank correlation at least 0.98 with a kept feature
+ba_current_debt_overdue,filters,rank correlation at least 0.98 with a kept feature
+ap_currdebt_sum,filters,rank correlation at least 0.98 with a kept feature
+ba_family_a_outstanding_total_max,filters,rank correlation at least 0.98 with a kept feature
+ap_outstandingdebt_max,filters,rank correlation at least 0.98 with a kept feature
+ba_closed_overduemax_max,filters,rank correlation at least 0.98 with a kept feature
+ba_family_b_contracts_sum,filters,rank correlation at least 0.98 with a kept feature
+ba_pay_closed_n_collateral,filters,rank correlation at least 0.98 with a kept feature
+dateofbirth_342d,filters,rank correlation at least 0.98 with a kept feature
+ba_pay_active_dpd_mean,filters,rank correlation at least 0.98 with a kept feature
+numinstregularpaidest_4493210l,filters,rank correlation at least 0.98 with a kept feature
+ba_active_contractsum_sum,filters,rank correlation at least 0.98 with a kept feature
+numinstunpaidmaxest_4493212l,filters,rank correlation at least 0.98 with a kept feature
+numinsttopaygrest_4493213l,filters,rank correlation at least 0.98 with a kept feature
+numinstunpaidmax_3546851l,filters,rank correlation at least 0.98 with a kept feature
+ba_active_credlmt_sum,filters,rank correlation at least 0.98 with a kept feature
+numactivecreds_622l,filters,rank correlation at least 0.98 with a kept feature
+inittransactionamount_650a,filters,rank correlation at least 0.98 with a kept feature
+ba_closed_dpdmax_max,filters,rank correlation at least 0.98 with a kept feature
+numinstpaidearly3d_3546850l,filters,rank correlation at least 0.98 with a kept feature
+mindbdtollast24m_4525191p,filters,rank correlation at least 0.98 with a kept feature
+ba_pay_closed_n_months,filters,rank correlation at least 0.98 with a kept feature
+ap_n_contacts_primary_mobile,filters,rank correlation at least 0.98 with a kept feature
+ba_family_a_contracts_sum,filters,rank correlation at least 0.98 with a kept feature
+ba_pay_active_dpd_max,filters,rank correlation at least 0.98 with a kept feature
+numinstmatpaidtearly2d_4499204l,filters,rank correlation at least 0.98 with a kept feature
+pmtssum_45a,filters,rank correlation at least 0.98 with a kept feature
+lastdelinqdate_224d,filters,rank correlation at least 0.98 with a kept feature
+ba_pay_active_n_collateral,filters,rank correlation at least 0.98 with a kept feature
+ba_pay_active_overdue_max,filters,rank correlation at least 0.98 with a kept feature
+ba_pay_closed_dpd_mean,filters,rank correlation at least 0.98 with a kept feature
+ap_n_init_pos,filters,rank correlation at least 0.98 with a kept feature
+ba_active_dpdmax_max,filters,rank correlation at least 0.98 with a kept feature
+numinstlswithoutdpd_562l,filters,rank correlation at least 0.98 with a kept feature
+equalitydataagreement_891l,protected,protected characteristic: removed by policy
+lastdependentsnum_448l,protected,protected characteristic: removed by policy
+maritalst_385m,protected,protected characteristic: removed by policy
+maritalst_893m,protected,protected characteristic: removed by policy
+dateofbirth_337d,age,"age (birth date): excluded by default, next step measures what it would add"
+previouscontdistrict_112m,proxy,"location value: proxy for protected characteristics, drift risk"
+pe_n_other_persons,proxy,number of other persons on the application: proxy for family size
+pe_years_employed,drift,major shift (CSI > 0.25) and under half of its early Gini in late weeks
+ba_closed_n_purpose_96a8fdfe,drift,major shift (CSI > 0.25) and under half of its early Gini in late weeks
+ap_n_postype_p177_117_192,drift,"constant early, varying late: a field introduced mid-way, 'unknown' counted as 0 early"
+ap_n_postype_p46_145_78,drift,"constant early, varying late: a field introduced mid-way, 'unknown' counted as 0 early"
+ap_n_postype_p149_40_170,drift,"constant early, varying late: a field introduced mid-way, 'unknown' counted as 0 early"
+ap_n_postype_p60_146_156,drift,"constant early, varying late: a field introduced mid-way, 'unknown' counted as 0 early"
+ap_n_postype_p67_102_161,drift,"constant early, varying late: a field introduced mid-way, 'unknown' counted as 0 early"
+pe_safeguaranty,drift,"constant early, varying late: a field introduced mid-way, 'unknown' counted as 0 early"
+pmtscount_423l,drift,"discontinued: filled early, empty late"
+description_5085714m,drift,"appeared late with a single value: a period marker, no information on the applicant"
