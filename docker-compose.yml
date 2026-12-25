@@ -9,7 +9,7 @@ services:
     volumes:
       - pgdata:/var/lib/postgresql/data     # database files survive container restarts
       - ./sql/init:/docker-entrypoint-initdb.d:ro   # scripts run on first start (step 9)
-    shm_size: 1gb                           # shared memory for parallel queries
+    shm_size: 2gb                           # shared memory for parallel queries
     command: >
       postgres
       -c shared_buffers=2GB
