@@ -15,6 +15,7 @@ from dataclasses import dataclass
 from typing import Callable
 import ctypes
 import gc
+from pathlib import Path
 
 import numpy as np
 import pandas as pd
@@ -40,6 +41,15 @@ class CVResult:
     folds: pd.DataFrame         # one row per fold: sizes, gini, ks, pr_auc, best_iteration, seconds
     weekly: pd.DataFrame        # one row per validation week: week_num, fold, n_cases, n_defaults, gini, used
     summary: dict               # means over folds + weekly Gini trend
+    models: list | None = None  # one per fold, when run with keep_models=True
+
+
+@dataclass
+class FittedModel:
+    predict: Callable[[pd.DataFrame], np.ndarray]   # risk scores, higher = riskier
+    best_iteration: int | None = None               # tree models with early stopping
+    model: object = None                            # the trained model itself, when it must be saved
+
 
 def _release_memory() -> None:
     """Free unreachable objects and hand freed heap memory back to the OS (Linux)."""
@@ -82,6 +92,14 @@ def load_case_features(first_holdout_week: int = HOLDOUT_FIRST_WEEK) -> pd.DataF
         {"first_holdout_week": first_holdout_week})
 
 
+FEATURE_LIST = Path(__file__).resolve().parents[1] / "docs/feature_list.json"
+
+
+def load_feature_list(path: Path = FEATURE_LIST) -> list[str]:
+    """The model's features, in order, from the schema contract (docs/feature_list.json)."""
+    return [f["name"] for f in json.loads(Path(path).read_text(encoding="utf-8"))["features"]]
+
+
 def model_frame(df: pd.DataFrame, id_columns=("case_id", "week_num", "target")):
     """Split into (X, ids): numbers and flags -> float32, text -> category.
 
@@ -103,18 +121,25 @@ def model_frame(df: pd.DataFrame, id_columns=("case_id", "week_num", "target")):
     return pd.DataFrame(columns), ids
 
 
-def run_forward_cv(fit, X: pd.DataFrame, ids: pd.DataFrame, verbose: bool = True) -> CVResult:
-    """Train `fit` on each forward fold and score the following block."""
+def run_forward_cv(fit, X: pd.DataFrame, ids: pd.DataFrame, verbose: bool = True,
+                   folds=None, keep_models: bool = False) -> CVResult:
+    """Train `fit` on each fold and score its validation rows (default: the forward-chaining folds).
+
+    folds: a list of Fold objects (e.g. grouped_folds(...)); None = forward_folds(weeks).
+    keep_models: also return the trained model of each fold (FittedModel.model), e.g. to save them.
+    """
     weeks = ids["week_num"].to_numpy(dtype=int)
     y = ids["target"].to_numpy(dtype=int)
     case_ids = ids["case_id"].to_numpy()
+    folds = forward_folds(weeks) if folds is None else folds
 
-    predictions, fold_rows = [], []
-    for fold in forward_folds(weeks):
+    predictions, fold_rows, models = [], [], []
+    for fold in folds:
         started = time.time()
         model = fit(X.iloc[fold.fit_idx], y[fold.fit_idx],
                     X.iloc[fold.early_stop_idx], y[fold.early_stop_idx])
         seconds = time.time() - started
+        models.append(model.model)
 
         score = np.asarray(model.predict(X.iloc[fold.valid_idx]), dtype=float)
         y_valid = y[fold.valid_idx]
@@ -132,11 +157,9 @@ def run_forward_cv(fit, X: pd.DataFrame, ids: pd.DataFrame, verbose: bool = True
             print(f"{fold.name}: gini {r['gini']:.4f}  ks {r['ks']:.4f}  "
                   f"best_iteration {r['best_iteration']}  {seconds:.0f}s", flush=True)
 
-    del model, score
-    _release_memory()
     predictions = pd.concat(predictions, ignore_index=True)
-    folds = pd.DataFrame(fold_rows)
-    folds["best_iteration"] = folds["best_iteration"].astype("Int32")
+    folds_table = pd.DataFrame(fold_rows)
+    folds_table["best_iteration"] = folds_table["best_iteration"].astype("Int32")
 
     weekly = weekly_gini(predictions["target"], predictions["score"], predictions["week_num"])
     trend = gini_trend(weekly)                               # uses metrics' column name "week"
@@ -145,15 +168,15 @@ def run_forward_cv(fit, X: pd.DataFrame, ids: pd.DataFrame, verbose: bool = True
     weekly.insert(1, "fold", weekly["week_num"].map(week_fold))
 
     summary = {
-        "gini_mean": float(folds["gini"].mean()),
-        "ks_mean": float(folds["ks"].mean()),
+        "gini_mean": float(folds_table["gini"].mean()),
+        "ks_mean": float(folds_table["ks"].mean()),
         "weekly_gini_mean": trend["mean"],
         "weekly_gini_slope": trend["slope"],
         "weekly_gini_residual_std": trend["residual_std"],
     }
     if verbose:
         print({k: round(v, 4) for k, v in summary.items()})
-    return CVResult(predictions, folds, weekly, summary)
+    return CVResult(predictions, folds_table, weekly, summary, models if keep_models else None)
 
 
 def save_run(result: CVResult, *, run_id: str, phase: int, feature_set: str, model: str,

@@ -113,9 +113,27 @@ def gini_drop(reference_gini: float, comparison_gini: float) -> float:
 # ---------------------------------------------------------------- population stability
 
 def _numeric_bins(reference: pd.Series, current: pd.Series, n_bins: int):
-    """Bins for numeric values: deciles (n_bins) of the reference with duplicate edges merged,
-    open-ended first and last bins, missing values in their own bin.
+    """Bins for numeric values: one bin per value when the reference has at most n_bins distinct values
+    (plus "other" for values never seen in the reference), otherwise deciles (n_bins) of the reference
+    with duplicate edges merged and open-ended first and last bins. Missing values in their own bin.
     Returns the bin labels of reference and current, and the bins in their natural order."""
+    distinct = np.unique(reference.dropna().to_numpy(float))
+    if len(distinct) <= n_bins:          # few values (constants, flags, small counts): one bin per value
+        names = [f"= {v:.4g}" for v in distinct]
+
+        def label_values(values: pd.Series) -> pd.Series:
+            x = values.to_numpy(float)
+            out = np.full(len(x), OTHER, dtype=object)          # values never seen in the reference
+            if len(distinct):
+                idx = np.minimum(np.searchsorted(distinct, x), len(distinct) - 1)
+                match = distinct[idx] == x
+                out[match] = np.array(names, dtype=object)[idx[match]]
+            out[np.isnan(x)] = MISSING
+            return pd.Series(out, index=values.index)
+
+        return label_values(reference), label_values(current), names + [OTHER, MISSING]
+
+    # many values: reference deciles (this part runs only when the branch above did not return)
     edges = np.unique(np.nanquantile(reference.to_numpy(float), np.linspace(0, 1, n_bins + 1)))
     inner = edges[1:-1]                          # first and last bin are open-ended
     bounds = np.r_[-np.inf, inner, np.inf]

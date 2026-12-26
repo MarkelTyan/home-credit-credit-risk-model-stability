@@ -178,3 +178,10 @@ def test_profit_curve_peaks_before_approving_everyone():
     best = curve.loc[curve["realised_profit"].idxmax(), "approval_rate"]
     assert 0 < best < 1                                              # neither nobody nor everybody
     assert curve["default_rate"].dropna().is_monotonic_increasing    # riskier as more are approved
+
+
+def test_psi_sees_a_shift_from_a_constant_reference():
+    ref = np.zeros(10_000)
+    cur = np.r_[np.zeros(5_000), np.ones(5_000)]
+    assert psi(ref, cur) > 1.0                    # half the values left the only reference value
+    assert psi(ref, ref) == pytest.approx(0.0, abs=1e-12)
