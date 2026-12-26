@@ -63,3 +63,32 @@ CREATE TABLE IF NOT EXISTS results.cv_predictions (
     score   real NOT NULL,
     PRIMARY KEY (run_id, case_id)
 );
+
+-- Holdout scores per case and model version: raw score, calibrated PD and decision band (Phase 6, Power BI).
+CREATE TABLE IF NOT EXISTS results.holdout_scores (
+    version text,
+    case_id bigint,
+    score   real,
+    pd      real,
+    band    text CHECK (band IN ('approve', 'review', 'decline')),
+    PRIMARY KEY (version, case_id)
+);
+
+-- Top reasons (up to 4) per referred or declined holdout case: reason code and summed SHAP (log-odds).
+CREATE TABLE IF NOT EXISTS results.holdout_reasons (
+    version      text,
+    case_id      bigint,
+    band         text,
+    rank         smallint,
+    reason_code  text,
+    contribution real,
+    PRIMARY KEY (version, case_id, rank)
+);
+-- Group metrics by gender on the holdout (gender is not a model input).
+CREATE TABLE IF NOT EXISTS results.fairness_holdout (
+    version text,
+    grp     text,
+    metric  text,
+    value   double precision,
+    PRIMARY KEY (version, grp, metric)
+);

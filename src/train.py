@@ -41,3 +41,14 @@ def save_model_version(version: str, boosters: list, features: list[dict], param
     }
     (out / "metadata.json").write_text(json.dumps(meta, indent=2, default=str), encoding="utf-8")
     return out
+
+
+def add_to_version(version: str, filename: str, content: dict) -> Path:
+    """Add a file to an existing version (e.g. calibration, decision policy). Existing files are never replaced."""
+    path = MODELS_DIR / version / filename
+    if not path.parent.exists():
+        raise FileNotFoundError(f"model version {version} does not exist")
+    if path.exists():
+        raise FileExistsError(f"{path} already exists: files in a version are never overwritten")
+    path.write_text(json.dumps(content, indent=2, default=str), encoding="utf-8")
+    return path

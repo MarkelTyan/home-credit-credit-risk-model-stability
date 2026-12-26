@@ -1,0 +1,357 @@
+feature,reason_code,reason_text
+actualdpdtolerance_344p,R01,Payment history on previous credit
+amtinstpaidbefduel24m_4187115a,R99,Other application information
+annuity_780a,R05,Requested loan amount and terms
+annuitynextmonth_57a,R05,Requested loan amount and terms
+applications30d_658l,R99,Other application information
+applicationscnt_1086l,R99,Other application information
+applicationscnt_464l,R99,Other application information
+applicationscnt_629l,R99,Other application information
+applicationscnt_867l,R02,Number of recent credit applications and enquiries
+avgdbddpdlast24m_3658932p,R01,Payment history on previous credit
+avgdbddpdlast3m_4187120p,R01,Payment history on previous credit
+avgdbdtollast24m_4525197p,R99,Other application information
+avgdpdtolclosure24_3658938p,R01,Payment history on previous credit
+avginstallast24m_3658937a,R99,Other application information
+avglnamtstart24m_4525187a,R99,Other application information
+avgmaxdpdlast9m_3716943p,R01,Payment history on previous credit
+avgoutstandbalancel6m_4187114a,R99,Other application information
+avgpmtlast12m_4525200a,R99,Other application information
+bankacctype_710l,R99,Other application information
+cardtype_51l,R99,Other application information
+clientscnt12m_3712952l,R99,Other application information
+clientscnt3m_3712950l,R99,Other application information
+clientscnt6m_3712949l,R99,Other application information
+clientscnt_100l,R99,Other application information
+clientscnt_1022l,R99,Other application information
+clientscnt_1071l,R99,Other application information
+clientscnt_1130l,R99,Other application information
+clientscnt_157l,R99,Other application information
+clientscnt_304l,R99,Other application information
+clientscnt_493l,R99,Other application information
+clientscnt_533l,R99,Other application information
+clientscnt_887l,R99,Other application information
+clientscnt_946l,R99,Other application information
+cntincpaycont9m_3716944l,R99,Other application information
+cntpmts24_3658933l,R01,Payment history on previous credit
+commnoinclast6m_3546845l,R99,Other application information
+credamount_770a,R05,Requested loan amount and terms
+credtype_322l,R99,Other application information
+currdebt_22a,R04,Current credit commitments
+currdebtcredtyperange_828a,R04,Current credit commitments
+datefirstoffer_1144d,R99,Other application information
+datefirstoffer_1144d_legacy,R99,Other application information
+datelastinstal40dpd_247d,R01,Payment history on previous credit
+datelastunpaid_3546854d,R99,Other application information
+daysoverduetolerancedd_3976961l,R01,Payment history on previous credit
+disbursedcredamount_1113a,R05,Requested loan amount and terms
+disbursementtype_67l,R99,Other application information
+downpmt_116a,R99,Other application information
+dtlastpmtallstes_4499206d,R99,Other application information
+eir_270l,R05,Requested loan amount and terms
+equalityempfrom_62l,R99,Other application information
+firstclxcampaign_1125d,R99,Other application information
+firstclxcampaign_1125d_censored,R99,Other application information
+firstdatedue_489d,R99,Other application information
+homephncnt_628l,R09,Information provided in the application
+inittransactioncode_186l,R99,Other application information
+interestrategrace_34l,R99,Other application information
+isbidproduct_1095l,R08,Type of loan product
+isdebitcard_729l,R99,Other application information
+lastapprcommoditycat_1041m,R99,Other application information
+lastapprcredamount_781a,R05,Requested loan amount and terms
+lastcancelreason_561m,R99,Other application information
+lastrejectcommoditycat_161m,R99,Other application information
+lastrejectcredamount_222a,R05,Requested loan amount and terms
+lastrejectdate_50d,R99,Other application information
+lastrejectreason_759m,R07,Previous applications with the lender
+lastrejectreasonclient_4145040m,R99,Other application information
+lastst_736l,R99,Other application information
+maininc_215a,R99,Other application information
+mastercontrelectronic_519l,R99,Other application information
+mastercontrexist_109l,R99,Other application information
+maxannuity_159a,R05,Requested loan amount and terms
+maxannuity_4075009a,R05,Requested loan amount and terms
+maxdbddpdlast1m_3658939p,R01,Payment history on previous credit
+maxdbddpdtollast12m_3658940p,R01,Payment history on previous credit
+maxdbddpdtollast6m_4187119p,R01,Payment history on previous credit
+maxdebt4_972a,R04,Current credit commitments
+maxdpdfrom6mto36m_3546853p,R01,Payment history on previous credit
+maxdpdinstldate_3546855d,R01,Payment history on previous credit
+maxdpdinstlnum_3546846p,R01,Payment history on previous credit
+maxdpdlast12m_727p,R01,Payment history on previous credit
+maxdpdlast24m_143p,R01,Payment history on previous credit
+maxdpdlast3m_392p,R01,Payment history on previous credit
+maxdpdlast6m_474p,R01,Payment history on previous credit
+maxdpdlast9m_1059p,R01,Payment history on previous credit
+maxdpdtolerance_374p,R01,Payment history on previous credit
+maxinstallast24m_3658928a,R99,Other application information
+maxlnamtstart6m_4525199a,R99,Other application information
+maxoutstandbalancel12m_4187113a,R99,Other application information
+maxpmtlast3m_4525190a,R99,Other application information
+mindbddpdlast24m_3658935p,R01,Payment history on previous credit
+mobilephncnt_593l,R09,Information provided in the application
+monthsannuity_845l,R05,Requested loan amount and terms
+numactivecredschannel_414l,R99,Other application information
+numactiverelcontr_750l,R99,Other application information
+numcontrs3months_479l,R99,Other application information
+numincomingpmts_3546848l,R01,Payment history on previous credit
+numinstlallpaidearly3d_817l,R01,Payment history on previous credit
+numinstls_657l,R99,Other application information
+numinstlsallpaid_934l,R99,Other application information
+numinstlswithdpd10_728l,R01,Payment history on previous credit
+numinstlswithdpd5_4187116l,R01,Payment history on previous credit
+numinstpaidearly5d_1087l,R99,Other application information
+numinstpaidearly_338l,R99,Other application information
+numinstpaidlastcontr_4325080l,R99,Other application information
+numinstpaidlate1d_3546852l,R99,Other application information
+numinstregularpaid_973l,R99,Other application information
+numinsttopaygr_769l,R04,Current credit commitments
+numnotactivated_1143l,R99,Other application information
+numpmtchanneldd_318l,R99,Other application information
+numrejects9m_859l,R07,Previous applications with the lender
+opencred_647l,R99,Other application information
+paytype1st_925l,R99,Other application information
+paytype_783l,R99,Other application information
+pctinstlsallpaidearl3d_427l,R99,Other application information
+pctinstlsallpaidlat10d_839l,R99,Other application information
+pctinstlsallpaidlate1d_3546856l,R99,Other application information
+pctinstlsallpaidlate4d_3546849l,R99,Other application information
+pctinstlsallpaidlate6d_3546844l,R99,Other application information
+pmtnum_254l,R05,Requested loan amount and terms
+posfpd10lastmonth_333p,R99,Other application information
+posfpd30lastmonth_3976960p,R99,Other application information
+posfstqpd30lastmonth_3976962p,R99,Other application information
+price_1097a,R05,Requested loan amount and terms
+sellerplacecnt_915l,R99,Other application information
+sellerplacescnt_216l,R99,Other application information
+sumoutstandtotal_3546847a,R99,Other application information
+totalsettled_863a,R99,Other application information
+totinstallast1m_4525188a,R99,Other application information
+twobodfilling_608l,R99,Other application information
+typesuite_864l,R99,Other application information
+contractssum_5085716l,R99,Other application information
+days120_123l,R02,Number of recent credit applications and enquiries
+days180_256l,R02,Number of recent credit applications and enquiries
+days30_165l,R02,Number of recent credit applications and enquiries
+days360_512l,R02,Number of recent credit applications and enquiries
+days90_310l,R02,Number of recent credit applications and enquiries
+education_1103m,R06,"Income, employment and education information"
+firstquarter_103l,R99,Other application information
+for3years_128l,R99,Other application information
+for3years_504l,R99,Other application information
+for3years_584l,R99,Other application information
+formonth_118l,R99,Other application information
+formonth_206l,R99,Other application information
+formonth_535l,R99,Other application information
+forquarter_1017l,R99,Other application information
+forquarter_462l,R99,Other application information
+forquarter_634l,R99,Other application information
+fortoday_1092l,R99,Other application information
+forweek_1077l,R99,Other application information
+forweek_528l,R99,Other application information
+forweek_601l,R99,Other application information
+foryear_618l,R99,Other application information
+foryear_818l,R99,Other application information
+foryear_850l,R99,Other application information
+fourthquarter_440l,R99,Other application information
+requesttype_4525192l,R06,"Income, employment and education information"
+riskassesment_302t,R99,Other application information
+riskassesment_940t,R99,Other application information
+secondquarter_766l,R99,Other application information
+thirdquarter_1082l,R99,Other application information
+has_static_cb_0,R99,Other application information
+ap_n_applications,R07,Previous applications with the lender
+ap_n_applications_30d,R07,Previous applications with the lender
+ap_n_applications_90d,R07,Previous applications with the lender
+ap_n_applications_365d,R07,Previous applications with the lender
+ap_days_since_last_application,R07,Previous applications with the lender
+ap_days_since_first_application,R03,Length and record of credit history
+ap_days_since_last_approval,R07,Previous applications with the lender
+ap_n_approvals_365d,R07,Previous applications with the lender
+ap_days_since_last_activation,R07,Previous applications with the lender
+ap_days_since_last_payment_581,R07,Previous applications with the lender
+ap_days_since_last_payment_3545839,R07,Previous applications with the lender
+ap_n_status_d,R07,Previous applications with the lender
+ap_n_status_k,R07,Previous applications with the lender
+ap_n_status_a,R07,Previous applications with the lender
+ap_n_status_t,R07,Previous applications with the lender
+ap_n_account_ac,R07,Previous applications with the lender
+ap_n_account_cl,R07,Previous applications with the lender
+ap_n_account_ca,R07,Previous applications with the lender
+ap_n_credtype_col,R07,Previous applications with the lender
+ap_n_credtype_cal,R07,Previous applications with the lender
+ap_n_credtype_rel,R07,Previous applications with the lender
+ap_n_init_ndf,R07,Previous applications with the lender
+ap_n_cancel_p94_109_143,R07,Previous applications with the lender
+ap_n_cancel_p30_86_84,R07,Previous applications with the lender
+ap_n_cancel_p180_60_137,R07,Previous applications with the lender
+ap_n_cancel_p73_130_169,R07,Previous applications with the lender
+ap_n_cancel_p198_89_166,R07,Previous applications with the lender
+ap_n_cancel_p85_114_140,R07,Previous applications with the lender
+ap_n_reject_p94_109_143,R07,Previous applications with the lender
+ap_n_reject_p99_56_166,R07,Previous applications with the lender
+ap_n_reject_p45_84_106,R07,Previous applications with the lender
+ap_n_reject_p198_131_9,R07,Previous applications with the lender
+ap_n_clientreject_p94_109_143,R07,Previous applications with the lender
+ap_n_clientreject_p30_86_84,R07,Previous applications with the lender
+ap_n_bid_product,R07,Previous applications with the lender
+ap_n_debit_card,R07,Previous applications with the lender
+ap_credamount_max,R05,Requested loan amount and terms
+ap_credamount_mean,R05,Requested loan amount and terms
+ap_credamount_sum,R05,Requested loan amount and terms
+ap_annuity_max,R05,Requested loan amount and terms
+ap_annuity_mean,R05,Requested loan amount and terms
+ap_downpmt_mean,R07,Previous applications with the lender
+ap_currdebt_max,R04,Current credit commitments
+ap_credlmt_max,R07,Previous applications with the lender
+ap_actualbalance_max,R07,Previous applications with the lender
+ap_maxhisbal_max,R07,Previous applications with the lender
+ap_minhisbal_min,R07,Previous applications with the lender
+ap_revolvingaccount_max,R07,Previous applications with the lender
+ap_income_mean,R06,"Income, employment and education information"
+ap_byoccupationinc_max,R07,Previous applications with the lender
+ap_maxdpdtolerance_max,R01,Payment history on previous credit
+ap_n_maxdpdtolerance_positive,R01,Payment history on previous credit
+ap_pmtnum_mean,R05,Requested loan amount and terms
+ap_transactions_sum,R07,Previous applications with the lender
+ap_last_status,R07,Previous applications with the lender
+ap_last_credtype,R07,Previous applications with the lender
+ap_last_inittransactioncode,R07,Previous applications with the lender
+ap_last_cancelreason,R07,Previous applications with the lender
+ap_last_rejectreason,R07,Previous applications with the lender
+ap_last_education,R07,Previous applications with the lender
+ap_last_credamount,R05,Requested loan amount and terms
+ap_last_annuity,R05,Requested loan amount and terms
+ap_last_tenor,R07,Previous applications with the lender
+ap_last_income,R06,"Income, employment and education information"
+ap_last_actualdpd,R01,Payment history on previous credit
+ap_last_days_employed,R06,"Income, employment and education information"
+ap_n_cards_active,R07,Previous applications with the lender
+ap_n_cards_cancelled,R07,Previous applications with the lender
+ap_n_cards_inactive,R07,Previous applications with the lender
+ap_n_contacts_home_phone,R07,Previous applications with the lender
+ap_n_contacts_employment_phone,R06,"Income, employment and education information"
+ap_n_contacts_phone,R07,Previous applications with the lender
+ap_n_contacts_primary_email,R07,Previous applications with the lender
+ap_n_contact_types,R07,Previous applications with the lender
+has_applprev,R07,Previous applications with the lender
+ba_n_active,R99,Other application information
+ba_n_active_started_365d,R99,Other application information
+ba_active_days_since_last_start,R04,Current credit commitments
+ba_active_days_since_first_start,R03,Length and record of credit history
+ba_active_end_days_min,R04,Current credit commitments
+ba_active_end_days_max,R04,Current credit commitments
+ba_active_n_dpd_positive,R01,Payment history on previous credit
+ba_active_days_since_worst_dpd,R01,Payment history on previous credit
+ba_active_n_overdue_positive,R01,Payment history on previous credit
+ba_active_overduemax_max,R01,Payment history on previous credit
+ba_active_overduemax2_max,R01,Payment history on previous credit
+ba_active_overdue_instls_max,R01,Payment history on previous credit
+ba_active_monthly_instl_sum,R04,Current credit commitments
+ba_active_instl_sum,R04,Current credit commitments
+ba_active_outstanding_sum,R04,Current credit commitments
+ba_active_total_sum,R04,Current credit commitments
+ba_active_residual_sum,R04,Current credit commitments
+ba_active_credlmt_max,R04,Current credit commitments
+ba_active_instls_sum,R04,Current credit commitments
+ba_active_outstanding_instls_sum,R04,Current credit commitments
+ba_active_nominalrate_max,R04,Current credit commitments
+ba_active_effectiverate_max,R04,Current credit commitments
+ba_active_n_prolonged,R04,Current credit commitments
+ba_active_n_class_ea6782cc,R04,Current credit commitments
+ba_active_n_class_01f63ac8,R04,Current credit commitments
+ba_active_n_class_00135d9c,R04,Current credit commitments
+ba_active_n_status_other,R04,Current credit commitments
+ba_active_n_purpose_60c73645,R04,Current credit commitments
+ba_active_n_purpose_96a8fdfe,R04,Current credit commitments
+ba_active_n_lenders,R04,Current credit commitments
+ba_active_n_home_credit,R04,Current credit commitments
+ba_n_closed,R99,Other application information
+ba_n_closed_365d,R99,Other application information
+ba_closed_days_since_last_closure,R03,Length and record of credit history
+ba_closed_days_since_last_start,R03,Length and record of credit history
+ba_closed_days_since_first_start,R03,Length and record of credit history
+ba_closed_days_early_mean,R03,Length and record of credit history
+ba_closed_n_dpd_positive,R01,Payment history on previous credit
+ba_closed_days_since_worst_dpd,R01,Payment history on previous credit
+ba_closed_overduemax2_max,R01,Payment history on previous credit
+ba_closed_overdue_instls_sum,R01,Payment history on previous credit
+ba_closed_overdue_instls_max,R01,Payment history on previous credit
+ba_closed_monthly_instl_sum,R03,Length and record of credit history
+ba_closed_instl_sum,R03,Length and record of credit history
+ba_closed_outstanding_sum,R03,Length and record of credit history
+ba_closed_total_sum,R03,Length and record of credit history
+ba_closed_residual_sum,R03,Length and record of credit history
+ba_closed_credlmt_max,R03,Length and record of credit history
+ba_closed_instls_sum,R03,Length and record of credit history
+ba_closed_outstanding_instls_sum,R03,Length and record of credit history
+ba_closed_nominalrate_max,R03,Length and record of credit history
+ba_closed_effectiverate_max,R03,Length and record of credit history
+ba_closed_n_prolonged,R03,Length and record of credit history
+ba_closed_n_class_ea6782cc,R03,Length and record of credit history
+ba_closed_n_class_01f63ac8,R03,Length and record of credit history
+ba_closed_n_class_00135d9c,R03,Length and record of credit history
+ba_closed_n_class_42a42e75,R03,Length and record of credit history
+ba_closed_n_status_other,R03,Length and record of credit history
+ba_closed_n_purpose_60c73645,R03,Length and record of credit history
+ba_closed_n_purpose_5065c2b8,R03,Length and record of credit history
+ba_closed_n_lenders,R03,Length and record of credit history
+ba_closed_n_home_credit,R03,Length and record of credit history
+ba_family_a_contracts_max,R99,Other application information
+ba_family_a_n_role_other,R99,Other application information
+ba_family_b_contracts_max,R04,Current credit commitments
+ba_family_b_overdue_total_max,R01,Payment history on previous credit
+ba_family_b_outstanding_total_max,R04,Current credit commitments
+ba_family_b_n_role_other,R99,Other application information
+ba_current_debt_outstanding,R04,Current credit commitments
+ba_pay_active_n_months,R01,Payment history on previous credit
+ba_pay_active_n_dpd_positive,R01,Payment history on previous credit
+ba_pay_active_n_dpd_over30,R01,Payment history on previous credit
+ba_pay_active_dpd_max_365d,R01,Payment history on previous credit
+ba_pay_active_days_since_dpd,R01,Payment history on previous credit
+ba_pay_active_collateral_max,R04,Current credit commitments
+ba_pay_closed_dpd_max,R01,Payment history on previous credit
+ba_pay_closed_n_dpd_positive,R01,Payment history on previous credit
+ba_pay_closed_n_dpd_over30,R01,Payment history on previous credit
+ba_pay_closed_dpd_max_365d,R01,Payment history on previous credit
+ba_pay_closed_days_since_dpd,R01,Payment history on previous credit
+ba_pay_closed_overdue_max,R01,Payment history on previous credit
+ba_pay_closed_collateral_max,R99,Other application information
+has_bureau_a,R99,Other application information
+pe_n_references,R06,"Income, employment and education information"
+pe_education,R06,"Income, employment and education information"
+pe_employed_total,R06,"Income, employment and education information"
+pe_industry,R06,"Income, employment and education information"
+pe_housetype,R06,"Income, employment and education information"
+pe_incometype,R06,"Income, employment and education information"
+pe_income,R06,"Income, employment and education information"
+pe_contact_role,R06,"Income, employment and education information"
+pe_contact_type,R06,"Income, employment and education information"
+pe_contaddr_is_employer_addr,R06,"Income, employment and education information"
+pe_registered_eq_contact_zip,R06,"Income, employment and education information"
+pe_registered_eq_contact_district,R06,"Income, employment and education information"
+tx_n_deductions,R06,"Income, employment and education information"
+tx_amount_mean,R06,"Income, employment and education information"
+tx_amount_median,R06,"Income, employment and education information"
+tx_amount_min,R06,"Income, employment and education information"
+tx_amount_max,R06,"Income, employment and education information"
+tx_amount_sum,R06,"Income, employment and education information"
+tx_amount_cv,R06,"Income, employment and education information"
+tx_n_employers,R06,"Income, employment and education information"
+tx_share_employer_unknown,R06,"Income, employment and education information"
+has_tax,R99,Other application information
+dm_annuity_to_income,R05,Requested loan amount and terms
+dm_credit_to_income,R05,Requested loan amount and terms
+dm_credit_to_annuity,R05,Requested loan amount and terms
+dm_credit_to_price,R05,Requested loan amount and terms
+dm_total_instalments_to_income,R06,"Income, employment and education information"
+dm_bureau_outstanding_to_income,R04,Current credit commitments
+dm_share_contracts_ever_dpd,R01,Payment history on previous credit
+dm_share_closed_with_dpd,R01,Payment history on previous credit
+dm_share_pay_months_dpd,R01,Payment history on previous credit
+dm_share_applications_dpd,R01,Payment history on previous credit
+dm_income_to_tax_deduction,R06,"Income, employment and education information"
+dm_income_vs_last_application,R06,"Income, employment and education information"
+dm_credit_vs_last_application,R99,Other application information
+dm_credit_vs_largest_previous,R07,Previous applications with the lender
